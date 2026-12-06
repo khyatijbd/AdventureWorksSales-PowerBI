@@ -1,0 +1,23 @@
+Breakdown,Category,SalesAmount
+Weekday,Friday,4153092.89
+Weekday,Monday,4235385.79
+Weekday,Saturday,4127214.75
+Weekday,Sunday,4113748.62
+Weekday,Thursday,4154919.59
+Weekday,Tuesday,4342674.03
+Weekday,Wednesday,4231641.56
+Quarter,1,5521839.56
+Quarter,2,7089762.27
+Quarter,3,7639278.11
+Quarter,4,9107797.28
+Country,Australia,9061000.58
+Country,Canada,1977844.86
+Country,France,2644017.71
+Country,Germany,2894312.34
+Country,United Kingdom,3391712.21
+Country,United States,9389789.51
+Commute distance,0-1 Miles,11207592.22
+Commute distance,1-2 Miles,4541608.15
+Commute distance,10+ Miles,3750814.37
+Commute distance,2-5 Miles,4965514.44
+Commute distance,5-10 Miles,4893148.04
